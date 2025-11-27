@@ -1,0 +1,100 @@
+/*General*/
+body{
+  font-family: Gorgia, sans-serif;
+  margin:0;
+  Padding:0;
+  line-height:1.6;
+  background-color: gainsboro;
+  color: cadetblue;
+}
+.header{
+  background: whitesmoke;
+  color: hotpink;
+  text-align: center;
+  Padding:40px 20px;
+  line-height: 0.1;
+}
+.profile-img{
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 4px . solid.purple;
+  box-shadow: 0 8px rgba(0,0,1,1);
+  margin.bottom:15px;
+}
+.name{
+  font-size: 2.5em;
+  margin:0;
+}
+/*sections*/
+.section {
+  Padding: 40px 20px;
+  max-width: 200px;
+  margin: auto;
+}
+.nav{
+  color: blue;
+  text-align: center;
+  
+}
+.about{
+  background: lavender;
+  font-family: times new roman;
+  color: black;
+  border-radius: 0px;
+  align-items: left;
+  box-shadow: 5px 8px rgba(0,0,0,0.0);
+  margin: auto;
+}
+.claire{
+  font-family: times new roman;
+  color: purple;
+  background-color: wheat;
+}
+.skills{
+  background: lavender;
+  font-family: times new roman;
+  color: black;
+  border-radius: 0px;
+  align-items: left;
+  box-shadow:4px 7px rgba(0,0,0,0.0);
+  margin: auto;
+}
+.list-skills{
+  font-family: times new roman;
+  color: purple ;
+  background-color: wheat;
+}
+.project{
+  background: lavender;
+  font-family: times new roman;
+  color: black;
+  border-radius:10px;
+  align-items: left;
+  box-shadow:2px 8px rgba(0,0,0,0.1);
+  margin: auto;
+}
+.contact{
+  background: lavender;
+  font-family: times new roman;
+  color: purple;
+  border-radius:0px;
+  align-items: left;
+  box-shadow:5px 8px rgba(0,0,0,0.0);
+  margin: auto;
+}
+.contacts{
+  font-family: times new roman;
+  color: black ;
+  background-color: wheat;
+}
+.footer{
+  font-family: times new roman;
+  color: brown;
+  border-radius: 0px;
+  box-shadow:5px 8px rgba(0,0,0,0.0);
+  margin: auto;
+  text-align: center;
+  
+}
